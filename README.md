@@ -39,7 +39,7 @@
 
 ## 🚀 Uygulamalar
 
-### <img src="assets/icons/t-bridge.svg" width="26" height="26" align="absmiddle" /> 1. T-Bridge — Windows & Android Köprüsü
+### <img src="assets/icons/t-bridge.png" width="26" height="26" align="absmiddle" /> 1. T-Bridge — Windows & Android Köprüsü
 
 > Kablo, bulut veya hesap olmadan telefonunuz ile bilgisayarınızı aynı yerel Wi-Fi ağı üzerinden şifreli olarak bağlayan kontrol merkezi.
 
@@ -121,7 +121,7 @@
 
 ---
 
-### <img src="assets/icons/t-desk-viewer.svg" width="26" height="26" align="absmiddle" /> 5. T-Desk Viewer — Hepsi Bir Arada Android Belge Görüntüleyici
+### <img src="assets/icons/t-desk-viewer.png" width="26" height="26" align="absmiddle" /> 5. T-Desk Viewer — Hepsi Bir Arada Android Belge Görüntüleyici
 
 > PDF'ten Office belgelerine, EPUB'dan kod dosyalarına kadar tüm belgelerinizi tek çatı altında çevrimdışı ve reklamsız açan mobil okuyucu.
 
