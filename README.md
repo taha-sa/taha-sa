@@ -3,6 +3,7 @@
 </p>
 
 <h1 align="center">T-Suite Ekosistemi</h1>
+<p align="center">🌐 <strong>Desteklenen Diller:</strong> Türkçe (TR) · English (EN) · Deutsch (DE)</p>
 
 <p align="center">
   <strong>Günlük Windows ve Android iş akışları için geliştirilmiş; hızlı, reklamsız, telemetrisiz ve gizlilik odaklı araçlar ailesi.</strong>
@@ -10,6 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-blue?style=flat-square" alt="Platform" />
+  <img src="https://img.shields.io/badge/Diller-T%C3%BCrk%C3%A7e%20%7C%20English%20%7C%20Deutsch-blueviolet?style=flat-square" alt="Diller: Türkçe, English, Deutsch" />
   <img src="https://img.shields.io/badge/Telemetri-Yok-success?style=flat-square" alt="No Telemetry" />
   <img src="https://img.shields.io/badge/Gizlilik-100%25%20Yerel-gold?style=flat-square" alt="Local First" />
 </p>
