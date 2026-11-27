@@ -50,7 +50,8 @@
 - **Geniş Android Cihaz Desteği:** Xiaomi (HyperOS/MIUI), Samsung (One UI), Huawei/Honor, OPPO/Realme/OnePlus, Vivo, ASUS ve saf Android için uyarlanmış arka plan rehberi.
 
 <p align="center">
-  <img src="assets/screenshots/t-bridge.png" alt="T-Bridge Arayüzü" width="760" />
+  <img src="assets/screenshots/t-bridge.png" alt="T-Bridge Masaüstü Arayüzü" width="540" />
+  <img src="assets/screenshots/t-bridge-mobile.png" alt="T-Bridge Android Arayüzü" width="180" />
 </p>
 
 <p align="center">
@@ -128,6 +129,10 @@
 - **Chrome Hızında PDF Arama & Çift Motor:** Türkçe (`İ/I/ı/i`) uyumlu, piksel hassasiyetinde vurgulamalı Gelişmiş Motor + 60 MB üzeri dosyalar için akıcı Hızlı Yerel Motor.
 - **Kablosuz Sunum Kumandası:** T-Bridge üzerinden sunumunuzu PC ekranına aktarın, slaytları telefonunuzdan yönetin.
 - **Kod & Tablo Düzenleme + Uygulama Kilidi:** Metin/CSV düzenleme, favoriler ve hassas belgeler için biyometrik/PIN koruma.
+
+<p align="center">
+  <img src="assets/screenshots/t-desk-viewer.png" alt="T-Desk Viewer Android Arayüzü" width="280" />
+</p>
 
 <p align="center">
   <a href="https://github.com/taha-sa/tdesk-viewer-releases/releases/latest"><strong>⬇️ En Son Sürümü İndir (Android APK)</strong></a> ·
