@@ -26,6 +26,21 @@
 
 ---
 
+## 📦 Hızlı İndirme Tablosu — *Uygulamaların detayları için aşağı kaydırın* 👇
+
+| Uygulama | Platform | Öne Çıkan Özellik | Resmi Sürüm |
+|---|---|---|---|
+| **T-Suite (Toplu Kurulum)** | Windows x64 | Tüm T-Suite masaüstü uygulamalarını tek sihirbazla kurar | [![Release](https://img.shields.io/github/v/release/taha-sa/t-suite-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-suite-releases/releases/latest) |
+| **T-Bridge** | Windows x64 · Android | Yerel Wi-Fi dosya, pano, bildirim, kumanda & T-Suite Hub | [![Release](https://img.shields.io/github/v/release/taha-sa/t-bridge-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-bridge-releases/releases/latest) |
+| **T-Downloader** | Windows x64 · Chrome/Edge/Brave | Çok parçacıklı indirme, video/HLS, MV3 eklenti | [![Release](https://img.shields.io/github/v/release/taha-sa/t-downloader-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-downloader-releases/releases/latest) |
+| **T-DeskTree** | Windows x64 | NTFS MFT disk tarayıcı, etkileşimli Treemap & raporlar | [![Release](https://img.shields.io/github/v/release/taha-sa/t-desktree-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-desktree-releases/releases/latest) |
+| **T-RamCash** | Windows x64 | 5 katmanlı RAM temizleme, canlı tepsi & otomatik temizlik | [![Release](https://img.shields.io/github/v/release/taha-sa/t-ramcash-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-ramcash-releases/releases/latest) |
+| **T-Desk Viewer** | Android 8.0+ | PDF, Office, EPUB, Kod, ZIP + Sunum Kumandası | [![Release](https://img.shields.io/github/v/release/taha-sa/tdesk-viewer-releases?style=flat-square&color=059669&label=indir)](https://github.com/taha-sa/tdesk-viewer-releases/releases/latest) |
+
+> **Doğrulama & Güvenlik:** Tüm sürüm paketleri resmi \SHA256SUMS.txt\ özet dosyalarıyla ve imzalı güncelleyici manifestleriyle yayınlanır.
+
+---
+
 ## ✨ Neden T-Suite?
 
 | İlke | Ne Anlama Gelir? |
@@ -141,17 +156,7 @@
 
 ---
 
-## 📦 Hızlı İndirme Tablosu
 
-| Uygulama | Platform | Öne Çıkan Özellik | Resmi Sürüm |
-|---|---|---|---|
-| **T-Bridge** | Windows x64 · Android | Yerel Wi-Fi dosya, pano, bildirim, kumanda & T-Suite Hub | [![Release](https://img.shields.io/github/v/release/taha-sa/t-bridge-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-bridge-releases/releases/latest) |
-| **T-Downloader** | Windows x64 · Chrome/Edge/Brave | Çok parçacıklı indirme, video/HLS, MV3 eklenti | [![Release](https://img.shields.io/github/v/release/taha-sa/t-downloader-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-downloader-releases/releases/latest) |
-| **T-DeskTree** | Windows x64 | NTFS MFT disk tarayıcı, etkileşimli Treemap & raporlar | [![Release](https://img.shields.io/github/v/release/taha-sa/t-desktree-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-desktree-releases/releases/latest) |
-| **T-RamCash** | Windows x64 | 5 katmanlı RAM temizleme, canlı tepsi & otomatik temizlik | [![Release](https://img.shields.io/github/v/release/taha-sa/t-ramcash-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-ramcash-releases/releases/latest) |
-| **T-Desk Viewer** | Android 8.0+ | PDF, DOCX, PPTX, XLSX, EPUB, Kod, ZIP + Sunum Kumandası | [![Release](https://img.shields.io/github/v/release/taha-sa/tdesk-viewer-releases?style=flat-square&color=059669&label=indir)](https://github.com/taha-sa/tdesk-viewer-releases/releases/latest) |
-
-> **Doğrulama & Güvenlik:** Tüm sürüm paketleri resmi `SHA256SUMS.txt` özet dosyalarıyla ve imzalı güncelleyici manifestleriyle yayınlanır.
 
 ---
 
