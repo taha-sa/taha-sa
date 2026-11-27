@@ -1,92 +1,166 @@
-<p align="center">
-  <img src="assets/icons/t-suite.svg" alt="T-Suite Logo" width="88" height="88" />
+<div align="center">
+
+<img src="assets/icons/t-suite.svg" alt="T-Suite Logo" width="96" height="96" />
+
+<h1>T-Suite Ekosistemi</h1>
+
+<p>
+  <strong>Windows ve Android için geliştirilmiş; hafif, reklamsız, tamamen yerel ve gizlilik odaklı günlük araçlar ailesi.</strong>
 </p>
 
-<h1 align="center">T-Suite Ekosistemi</h1>
-<p align="center">🌐 <strong>Desteklenen Diller:</strong> Türkçe (TR) · English (EN) · Deutsch (DE)</p>
+<p>
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-1F2937?style=for-the-badge&logo=windows&logoColor=F59E0B" alt="Platform" />
+  <img src="https://img.shields.io/badge/Diller-TR%20%C2%B7%20EN%20%C2%B7%20DE-1F2937?style=for-the-badge&logoColor=white" alt="Diller" />
+  <img src="https://img.shields.io/badge/Telemetri-S%C4%B1f%C4%B1r-065F46?style=for-the-badge" alt="Sıfır Telemetri" />
+  <img src="https://img.shields.io/badge/Mimari-%25100%20Yerel-B45309?style=for-the-badge" alt="%100 Yerel" />
+</p>
+
+<p>
+  <a href="#-uygulamalar">Uygulamalar</a> •
+  <a href="#-neden-t-suite">Neden T-Suite?</a> •
+  <a href="#-hızlı-indirme-tablosu">Hızlı İndirme</a> •
+  <a href="#-english-overview">English</a>
+</p>
+
+</div>
+
+---
+
+## ✨ Neden T-Suite?
+
+| İlke | Ne Anlama Gelir? |
+|---|---|
+| ⚡ **Gerçek Hız & Düşük Kaynak** | Şişkin Electron kopyaları yok; her araç işine en uygun yerel motorla (Rust/Tauri, .NET 10, WPF, Kotlin, NTFS MFT) çalışır. |
+| 🔒 **%100 Yerel & Sıfır Telemetri** | Hesap zorunluluğu yok, bulut yüklemesi yok, reklam veya izleyici yok. Dosyalarınız ve verileriniz yalnızca cihazlarınızda kalır. |
+| 🔗 **Birlikte Çalışan Ekosistem** | **T-Bridge**, bilgisayardaki tüm T-Suite uygulamalarını tek merkezden yönetir, başlatır ve tek tıkla günceller. |
+| 🌍 **3 Dilde Yerel Deneyim** | Tüm uygulamalar **Türkçe (TR)**, **English (EN)** ve **Deutsch (DE)** arayüzüyle gelir. |
+
+---
+
+## 🚀 Uygulamalar
+
+### <img src="assets/icons/t-bridge.svg" width="26" height="26" align="absmiddle" /> 1. T-Bridge — Windows & Android Köprüsü
+
+> Kablo, bulut veya hesap olmadan telefonunuz ile bilgisayarınızı aynı yerel Wi-Fi ağı üzerinden şifreli olarak bağlayan kontrol merkezi.
+
+- **Anlık Dosya & Klasör Aktarımı:** Boyut sınırı olmadan yerel Wi-Fi hızında çift yönlü aktarım ve Android "Paylaş" menüsünden tek dokunuşla PC'ye gönderim.
+- **Pano & Bildirim Senkronizasyonu:** Kopyaladığınız metinler cihazlar arasında anında senkronize olur; telefon bildirimlerini masaüstünden takip edersiniz.
+- **Uzaktan Kumanda & Sunum Köprüsü:** Bilgisayar sesini, medya oynatımını ve **T-Desk Viewer** sunumlarını telefonunuzdan yönetin.
+- **T-Suite Yönetim Merkezi:** Tüm T-Suite uygulamalarının durumunu tek panelden izleyin ve tek tıkla güncelleyin.
+- **Geniş Android Cihaz Desteği:** Xiaomi (HyperOS/MIUI), Samsung (One UI), Huawei/Honor, OPPO/Realme/OnePlus, Vivo, ASUS ve saf Android için uyarlanmış arka plan rehberi.
 
 <p align="center">
-  <strong>Günlük Windows ve Android iş akışları için geliştirilmiş; hızlı, reklamsız, telemetrisiz ve gizlilik odaklı araçlar ailesi.</strong>
+  <img src="assets/screenshots/t-bridge.png" alt="T-Bridge Arayüzü" width="760" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-blue?style=flat-square" alt="Platform" />
-  <img src="https://img.shields.io/badge/Diller-T%C3%BCrk%C3%A7e%20%7C%20English%20%7C%20Deutsch-blueviolet?style=flat-square" alt="Diller: Türkçe, English, Deutsch" />
-  <img src="https://img.shields.io/badge/Telemetri-Yok-success?style=flat-square" alt="No Telemetry" />
-  <img src="https://img.shields.io/badge/Gizlilik-100%25%20Yerel-gold?style=flat-square" alt="Local First" />
+  <a href="https://github.com/taha-sa/t-bridge-releases/releases/latest"><strong>⬇️ En Son Sürümü İndir (Windows & Android)</strong></a> ·
+  <a href="https://github.com/taha-sa/t-bridge-releases">Depo & Detaylar →</a>
 </p>
 
 ---
 
-## 🚀 Uygulamalar ve Ne İşe Yararlar?
+### <img src="assets/icons/t-downloader.svg" width="26" height="26" align="absmiddle" /> 2. T-Downloader — Çok Parçacıklı İndirme Yöneticisi
 
-### 1. <img src="assets/icons/t-bridge.svg" width="24" height="24" align="absmiddle" /> T-Bridge — Windows & Android Köprüsü
-> Telefonunuz ile bilgisayarınız arasında kablo veya bulut olmadan yerel Wi-Fi ağı üzerinden çalışan hızlı köprü.
+> Büyük dosyaları ve web medyalarını paralel parçalara bölerek tam hat hızında indiren Windows uygulaması ve Manifest V3 tarayıcı eklentisi.
 
-- **Anlık Dosya & Klasör Aktarımı:** Büyük dosyaları ve klasörleri tam yerel ağ hızında çift yönlü gönderin.
-- **Pano & Bildirim Senkronizasyonu:** Telefonda kopyaladığınız metni bilgisayarda yapıştırın, gelen bildirimleri masaüstünden yönetin.
-- **QR ile Kolay Eşleştirme:** Tek tarama veya 5 haneli kod ile saniyeler içinde güvenli bağlantı.
-
-<p align="center">
-  <img src="assets/screenshots/t-bridge.png" alt="T-Bridge Arayüzü" width="720" />
-</p>
-
-👉 **[İndir (Windows & Android)](https://github.com/taha-sa/t-bridge-releases/releases/latest)** · **[Depo & Kurulum](https://github.com/taha-sa/t-bridge-releases)**
-
----
-
-### 2. <img src="assets/icons/t-downloader.svg" width="24" height="24" align="absmiddle" /> T-Downloader — Çok Parçacıklı İndirme Yöneticisi
-> Büyük dosyaları ve tarayıcı indirmelerini parçalara bölerek en yüksek hızda indiren Windows uygulaması ve tarayıcı eklentisi.
-
-- **Çok Parçacıklı Hızlandırma:** İndirmeleri paralel bağlantılara bölerek bant genişliğini verimli kullanır.
-- **Tarayıcı Entegrasyonu:** Chrome, Brave ve Edge için Manifest V3 eklentisiyle indirmeleri doğrudan yakalar.
-- **Duraklat / Devam Et & Zamanlayıcı:** Yarım kalan indirmeleri kaldığı yerden sürdürün, kuyrukları yönetin.
+- **Çok Parçacıklı Hızlandırma:** Dosyaları eşzamanlı parçalara bölerek bağlantınızın tamamından yararlanır.
+- **Chrome / Edge / Brave Eklentisi:** Tarayıcı indirmelerini otomatik yakalar; sayfadaki video ve HLS akışları için indirme düğmesi sunar.
+- **Video & HLS Akış Desteği:** Kalite seçimi, `.m3u8` akış birleştirme, oturum çerezi aktarımı ve `yt-dlp` entegrasyonu.
+- **Kuyruk, Zamanlayıcı & Hız Limiti:** Duraklat/devam et, zamanlanmış indirmeler, hız sınırlandırma, otomatik kategoriler ve dahili SHA-256 doğrulama.
 
 <p align="center">
-  <img src="assets/screenshots/t-downloader.png" alt="T-Downloader Arayüzü" width="720" />
+  <img src="assets/screenshots/t-downloader.png" alt="T-Downloader Arayüzü" width="760" />
 </p>
-
-👉 **[İndir (EXE & Eklenti)](https://github.com/taha-sa/t-downloader-releases/releases/latest)** · **[Depo & Kurulum](https://github.com/taha-sa/t-downloader-releases)**
-
----
-
-### 3. <img src="assets/icons/t-desktree.svg" width="24" height="24" align="absmiddle" /> T-DeskTree — Hızlı Disk ve Klasör Ağacı Analizi
-> Diskinizde hangi klasörün veya dosyanın ne kadar yer kapladığını saniyeler içinde gösteren disk analiz aracı.
-
-- **Anlık Ağaç Görünümü:** Yüz binlerce dosyayı saniyeler içinde tarar ve boyuta göre sıralar.
-- **Görsel Doluluk Çubukları:** Üst klasöre oranla her dizinin gerçek yer kaplama yüzdesini gösterir.
-- **Hızlı Filtreleme & Dışa Aktarma:** Büyük dosyaları kolayca bulun ve raporları dışa aktarın.
 
 <p align="center">
-  <img src="assets/screenshots/t-desktree.png" alt="T-DeskTree Arayüzü" width="720" />
+  <a href="https://github.com/taha-sa/t-downloader-releases/releases/latest"><strong>⬇️ En Son Sürümü İndir (EXE, Portable & Eklenti)</strong></a> ·
+  <a href="https://github.com/taha-sa/t-downloader-releases">Depo & Detaylar →</a>
 </p>
 
-👉 **[İndir (Windows)](https://github.com/taha-sa/t-desktree-releases/releases/latest)** · **[Depo & Kurulum](https://github.com/taha-sa/t-desktree-releases)**
+---
+
+### <img src="assets/icons/t-desktree.svg" width="26" height="26" align="absmiddle" /> 3. T-DeskTree — Ultra Hızlı Disk & Klasör Analizi
+
+> Diskinizi hangi klasör ve dosyaların doldurduğunu saniyeler içinde görselleştiren, NTFS MFT destekli Windows disk analiz aracı.
+
+- **NTFS MFT Motoru:** Yüz binlerce dosyayı saniyeler içinde tarar; diğer dosya sistemlerinde yüksek hızlı yerel tarayıcıyla çalışır.
+- **Etkileşimli Treemap & Doluluk Çubukları:** Büyük dosya ve klasörleri renkli alan blokları ve oransal doluluk çubuklarıyla anında yakalayın.
+- **Uzantı, Kategori & Yaş Analizi:** En büyük dosyalar (Top List), dosya türü istatistikleri, dosya yaşı dağılımı ve dışa aktarılabilir raporlar.
+- **Tüy Gibi Hafif:** Kurulumsuz taşınabilir sürümü yalnızca ~715 KB, koyu ve açık tema destekli.
+
+<p align="center">
+  <img src="assets/screenshots/t-desktree.png" alt="T-DeskTree Arayüzü" width="760" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/taha-sa/t-desktree-releases/releases/latest"><strong>⬇️ En Son Sürümü İndir (Windows Kurulum & Portable)</strong></a> ·
+  <a href="https://github.com/taha-sa/t-desktree-releases">Depo & Detaylar →</a>
+</p>
 
 ---
 
-### 4. <img src="assets/icons/t-ramcash.svg" width="24" height="24" align="absmiddle" /> T-RamCash — Hafif Windows RAM Temizleyici
-> Windows sistemlerde biriken gereksiz bellek (RAM) önbelleğini ve çalışma kümelerini güvenle temizleyen sistem aracı.
+### <img src="assets/icons/t-ramcash.svg" width="26" height="26" align="absmiddle" /> 4. T-RamCash — Akıllı Windows Bellek (RAM) Temizleyici
 
-- **Tek Tıkla Bellek Temizliği:** Kullanılmayan çalışma kümelerini ve sistem önbelleğini anında boşaltır.
-- **Canlı Tepsi İzleme:** Sistem tepsisinden anlık RAM kullanım yüzdesini takip edin.
-- **Otomatik Zamanlayıcı:** Belirli aralıklarla veya eşik değer aşımında otomatik temizlik.
+> Biriken gereksiz sistem önbelleğini ve çalışma kümelerini yerel Windows NT API'leriyle güvenle boşaltan hafif bellek yöneticisi.
 
-👉 **[İndir (Windows)](https://github.com/taha-sa/t-ramcash-releases/releases/latest)** · **[Depo & Kurulum](https://github.com/taha-sa/t-ramcash-releases)**
+- **5 Katmanlı Bellek Temizliği:** İşlem çalışma kümeleri, sistem çalışma kümesi, değiştirilmiş sayfa listesi ve bekleme listelerini (Standby / Low-Priority Standby) seçmeli olarak temizler.
+- **Çift Otomatik Temizlik:** Belirlediğiniz RAM yüzdesi eşiğine (örn. %85) ulaşıldığında veya sabit dakika aralıklarında otomatik çalışır.
+- **Canlı Sistem Tepsisi İzleme:** Renkli uyarı/tehlike eşikleriyle görev çubuğu tepsisinden anlık bellek kullanımı takibi.
+- **Minimum Ayak İzi:** ~620 KB taşınabilir boyut, Koyu/Açık tema, Windows ile başlama ve "Her Zaman Üstte" desteği.
 
----
+<p align="center">
+  <img src="assets/screenshots/t-ramcash.png" alt="T-RamCash Arayüzü" width="760" />
+</p>
 
-### 5. <img src="assets/icons/t-desk-viewer.svg" width="24" height="24" align="absmiddle" /> T-Desk Viewer — Hızlı Android PDF Görüntüleyici
-> Android cihazlarda büyük PDF belgelerini akıcı ve reklamsız şekilde açan hafif mobil PDF okuyucu.
-
-- **Yüksek Performans:** Büyük boyutlu PDF dosyalarında hızlı sayfa geçişi ve akıcı yakınlaştırma.
-- **Tamamen Çevrimdışı:** İnternet bağlantısı veya hesap gerektirmez, belgeleriniz cihazınızda kalır.
-- **EAS İmzalı Resmi APK:** Doğrudan güvenli kurulum ve üzerine güncelleme desteği.
-
-👉 **[İndir (Android APK)](https://github.com/taha-sa/tdesk-viewer-releases/releases/latest)** · **[Depo & Kurulum](https://github.com/taha-sa/tdesk-viewer-releases)**
+<p align="center">
+  <a href="https://github.com/taha-sa/t-ramcash-releases/releases/latest"><strong>⬇️ En Son Sürümü İndir (Windows Kurulum & Portable)</strong></a> ·
+  <a href="https://github.com/taha-sa/t-ramcash-releases">Depo & Detaylar →</a>
+</p>
 
 ---
 
-## 🔒 Ortak İlkeler
-- **Telemetri ve Reklam Yok:** Hiçbir T-Suite uygulamasında izleme kodu, reklam veya veri toplama bulunmaz.
-- **Yerel Çalışma:** Verileriniz üçüncü taraf sunuculara gönderilmez, yalnızca kendi cihazlarınızda işlenir.
+### <img src="assets/icons/t-desk-viewer.svg" width="26" height="26" align="absmiddle" /> 5. T-Desk Viewer — Hepsi Bir Arada Android Belge Görüntüleyici
+
+> PDF'ten Office belgelerine, EPUB'dan kod dosyalarına kadar tüm belgelerinizi tek çatı altında çevrimdışı ve reklamsız açan mobil okuyucu.
+
+- **9+ Format Tek Uygulamada:** `PDF`, `DOCX`, `XLSX / CSV`, `PPTX`, `EPUB`, `Markdown`, `Kod / Metin`, `Görsel` ve `ZIP` arşiv desteği.
+- **Chrome Hızında PDF Arama & Çift Motor:** Türkçe (`İ/I/ı/i`) uyumlu, piksel hassasiyetinde vurgulamalı Gelişmiş Motor + 60 MB üzeri dosyalar için akıcı Hızlı Yerel Motor.
+- **Kablosuz Sunum Kumandası:** T-Bridge üzerinden sunumunuzu PC ekranına aktarın, slaytları telefonunuzdan yönetin.
+- **Kod & Tablo Düzenleme + Uygulama Kilidi:** Metin/CSV düzenleme, favoriler ve hassas belgeler için biyometrik/PIN koruma.
+
+<p align="center">
+  <a href="https://github.com/taha-sa/tdesk-viewer-releases/releases/latest"><strong>⬇️ En Son Sürümü İndir (Android APK)</strong></a> ·
+  <a href="https://github.com/taha-sa/tdesk-viewer-releases">Depo & Detaylar →</a>
+</p>
+
+---
+
+## 📦 Hızlı İndirme Tablosu
+
+| Uygulama | Platform | Öne Çıkan Özellik | Resmi Sürüm |
+|---|---|---|---|
+| **T-Bridge** | Windows x64 · Android | Yerel Wi-Fi dosya, pano, bildirim, kumanda & T-Suite Hub | [![Release](https://img.shields.io/github/v/release/taha-sa/t-bridge-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-bridge-releases/releases/latest) |
+| **T-Downloader** | Windows x64 · Chrome/Edge/Brave | Çok parçacıklı indirme, video/HLS, MV3 eklenti | [![Release](https://img.shields.io/github/v/release/taha-sa/t-downloader-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-downloader-releases/releases/latest) |
+| **T-DeskTree** | Windows x64 | NTFS MFT disk tarayıcı, etkileşimli Treemap & raporlar | [![Release](https://img.shields.io/github/v/release/taha-sa/t-desktree-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-desktree-releases/releases/latest) |
+| **T-RamCash** | Windows x64 | 5 katmanlı RAM temizleme, canlı tepsi & otomatik temizlik | [![Release](https://img.shields.io/github/v/release/taha-sa/t-ramcash-releases?style=flat-square&color=D97706&label=indir)](https://github.com/taha-sa/t-ramcash-releases/releases/latest) |
+| **T-Desk Viewer** | Android 8.0+ | PDF, DOCX, PPTX, XLSX, EPUB, Kod, ZIP + Sunum Kumandası | [![Release](https://img.shields.io/github/v/release/taha-sa/tdesk-viewer-releases?style=flat-square&color=059669&label=indir)](https://github.com/taha-sa/tdesk-viewer-releases/releases/latest) |
+
+> **Doğrulama & Güvenlik:** Tüm sürüm paketleri resmi `SHA256SUMS.txt` özet dosyalarıyla ve imzalı güncelleyici manifestleriyle yayınlanır.
+
+---
+
+<details>
+<summary><strong>🇬🇧 English Overview</strong></summary>
+
+<br/>
+
+**T-Suite** is a cohesive family of fast, ad-free, 100% local-first utilities for **Windows** and **Android** — built with zero telemetry and native performance in Turkish, English, and German.
+
+- **T-Bridge** (`Windows & Android`): Encrypted local Wi-Fi bridge for files, folders, clipboard, notifications, media/presentation remote, and unified T-Suite app management.
+- **T-Downloader** (`Windows + Chrome/Edge/Brave`): Multi-segment download accelerator with Manifest V3 browser extension, HLS/video stream support, scheduler, and built-in SHA-256 verification.
+- **T-DeskTree** (`Windows`): Ultra-fast NTFS MFT disk analyzer with interactive Treemap visualization, extension/age breakdown, and top-files explorer.
+- **T-RamCash** (`Windows`): 5-layer Windows NT memory cleaner with live tray monitor, threshold & interval auto-clean, and ~620 KB portable footprint.
+- **T-Desk Viewer** (`Android`): Offline all-in-one document viewer (PDF, DOCX, XLSX/CSV, PPTX, EPUB, Markdown, Code, Images, ZIP) with dual PDF engines, Chrome-speed search, and wireless T-Bridge presentation remote.
+
+</details>
